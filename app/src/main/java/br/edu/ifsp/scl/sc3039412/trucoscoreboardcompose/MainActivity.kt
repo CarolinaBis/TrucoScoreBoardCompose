@@ -153,7 +153,7 @@ fun TeamScoreColumn(
         Button(
             onClick = onAddOnePoint,
             enabled = !isGameOver,
-            modifier = Modifier.fillMaxWidth(0.4f).padding(bottom = 8.dp)
+            modifier = Modifier.width(140.dp).padding(bottom = 8.dp)
         ) {
             Text("+ 1 Ponto")
         }
@@ -161,7 +161,7 @@ fun TeamScoreColumn(
         Button(
             onClick = onAddThreePoints,
             enabled = !isGameOver,
-            modifier = Modifier.fillMaxWidth(0.4f)
+            modifier = Modifier.width(140.dp)
         ) {
             Text("+ 3 Pontos")
         }
